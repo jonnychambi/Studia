@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0F172A"/>
+  <text x="10" y="40" font-family="Inter,Arial" font-size="28" font-weight="700">
+    <tspan fill="#1D4ED8">St</tspan><tspan fill="#2DD4BF">ia</tspan>
+  </text>
+</svg>
