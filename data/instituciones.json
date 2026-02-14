@@ -1,0 +1,50 @@
+[
+  {
+    "id": "platzi",
+    "nombre": "Platzi",
+    "paises": ["Colombia", "México", "Perú", "Chile"],
+    "descripcion": "Plataforma de educación tecnológica con rutas de aprendizaje y mentorías en vivo.",
+    "sitio_web": "https://platzi.com",
+    "logo_placeholder": "PL"
+  },
+  {
+    "id": "coderhouse",
+    "nombre": "Coderhouse",
+    "paises": ["Argentina", "Chile", "Uruguay"],
+    "descripcion": "Bootcamps y carreras orientadas a empleabilidad en tecnología y producto digital.",
+    "sitio_web": "https://coderhouse.com",
+    "logo_placeholder": "CH"
+  },
+  {
+    "id": "tecsup",
+    "nombre": "TECSUP",
+    "paises": ["Perú"],
+    "descripcion": "Instituto con programas técnicos y diplomados aplicados para la industria digital.",
+    "sitio_web": "https://www.tecsup.edu.pe",
+    "logo_placeholder": "TS"
+  },
+  {
+    "id": "udla",
+    "nombre": "Universidad de Las Américas",
+    "paises": ["Ecuador"],
+    "descripcion": "Universidad con posgrados en analítica, innovación y transformación digital.",
+    "sitio_web": "https://www.udla.edu.ec",
+    "logo_placeholder": "UD"
+  },
+  {
+    "id": "uc",
+    "nombre": "Pontificia Universidad Católica de Chile",
+    "paises": ["Chile"],
+    "descripcion": "Formación universitaria y continua en ingeniería, datos y liderazgo tecnológico.",
+    "sitio_web": "https://www.uc.cl",
+    "logo_placeholder": "UC"
+  },
+  {
+    "id": "itba",
+    "nombre": "ITBA",
+    "paises": ["Argentina"],
+    "descripcion": "Universidad enfocada en ingeniería y tecnología con fuerte componente práctico.",
+    "sitio_web": "https://www.itba.edu.ar",
+    "logo_placeholder": "IT"
+  }
+]
