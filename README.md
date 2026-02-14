@@ -1,36 +1,65 @@
-# Studia MVP
+# Studia MVP (Vite + React + Firebase)
 
-Comparador de formación tech en LATAM (cursos, bootcamps, diplomados y maestrías), construido con Next.js App Router + TypeScript + TailwindCSS.
+Studia es un comparador de programas tech para LATAM orientado a validación de negocio por KPIs.
 
-## Requisitos
-- Node.js 18+
-- npm 9+
+## Stack
+- React + Vite + TypeScript
+- TailwindCSS
+- Firebase Firestore + Analytics
+- Firebase Hosting
 
-## Instalación
+## Estructura
+- `src/pages`: Home, detalle de programa, admin.
+- `src/components`: layout, buscador, cards, lead form.
+- `src/lib/firebase`: configuración, eventos, leads, programas, sesión.
+- `src/lib/analytics`: utilidades de filtrado/KPI.
+- `src/types`: tipos del dominio.
+- `src/lib/seed.json`: dataset inicial.
+- `scripts/seed.ts`: carga a Firestore.
+
+## Variables de entorno
+Copia `.env.example` a `.env` y completa valores.
+
+## Instalación y ejecución
 ```bash
 npm install
-```
-
-## Ejecutar en local
-```bash
 npm run dev
 ```
 
-Abrir en `http://localhost:3000`.
-
-## Build producción
+## Seed Firestore
+1. Crea una Service Account en Firebase/Google Cloud.
+2. Exporta ruta en `GOOGLE_APPLICATION_CREDENTIALS`.
+3. Ejecuta:
 ```bash
-npm run build
-npm run start
+npm run seed
 ```
 
-## Estructura
-- `app/`: rutas y componentes UI.
-- `data/`: fuentes JSON locales (`programas.json`, `instituciones.json`).
-- `lib/`: tipos, utilidades y acceso a datos.
+Esto carga `src/lib/seed.json` en colección `programs`.
 
-## Notas de arquitectura
-- Datos actualmente locales en JSON para iterar rápido.
-- `lib/data.ts` centraliza lectura de datos, preparando migración futura a API/DB.
-- Placeholders de monetización disponibles en `/para-instituciones`.
-- Placeholders de tracking por consola: `view_program`, `compare_add`, `lead_submit`.
+## Eventos/KPIs instrumentados
+Se envían a Analytics y también se guardan en Firestore (`events`):
+- `search_performed` (`query`, `filters`, `results_count`)
+- `view_program_clicked` (`program_id`, `institution`, `type`)
+- `lead_submitted` (`program_id`, `country`)
+
+`session_id` persistente en localStorage.
+
+### KPIs en `/admin`
+- KPI1 = búsquedas / sesiones.
+- KPI2 = clicks “Ver Programa” / resultados mostrados.
+- KPI3 = leads enviados / clicks “Ver Programa”.
+
+Además muestra últimas 50 filas de `events` y `leads`.
+
+## Deploy Firebase Hosting
+```bash
+npm run build
+firebase login
+firebase use <tu-project-id>
+firebase deploy
+```
+
+O con script:
+```bash
+npm run deploy
+```
