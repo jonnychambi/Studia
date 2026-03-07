@@ -1,0 +1,9 @@
+[
+  {"id":"inst-1","name":"Andes Tech Institute","country":"Colombia","programCount":14,"description":"Instituto especializado en programas de software, cloud y arquitectura para profesionales en crecimiento.","categories":["Software","Cloud","Arquitectura"]},
+  {"id":"inst-2","name":"CodeSur Academy","country":"Chile","programCount":11,"description":"Bootcamps intensivos orientados a inserción laboral en roles técnicos de alta demanda.","categories":["Full Stack","QA","Data"]},
+  {"id":"inst-3","name":"Universidad Digital LATAM","country":"México","programCount":9,"description":"Oferta de diplomados y maestrías tecnológicas con enfoque ejecutivo y regional.","categories":["IA","Transformación Digital","Gestión"]},
+  {"id":"inst-4","name":"DataForge","country":"Perú","programCount":8,"description":"Escuela enfocada en ingeniería y ciencia de datos para equipos de alto desempeño.","categories":["Data Engineering","Data Science","MLOps"]},
+  {"id":"inst-5","name":"Nube Pro School","country":"Argentina","programCount":10,"description":"Programas prácticos para arquitecturas cloud, DevOps y confiabilidad de sistemas.","categories":["AWS","DevOps","SRE"]},
+  {"id":"inst-6","name":"AI Makers Hub","country":"Uruguay","programCount":6,"description":"Formación en IA aplicada y herramientas de automatización para equipos de negocio.","categories":["IA Generativa","LLMs","Automatización"]},
+  {"id":"inst-7","name":"Insight Academy","country":"Ecuador","programCount":5,"description":"Capacitación en analítica y visualización para líderes y equipos de decisiones.","categories":["BI","DataViz","Storytelling"]}
+]
